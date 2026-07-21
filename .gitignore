@@ -1,0 +1,9 @@
+# MPLAB X build output
+build/
+dist/
+*.o
+*.hex
+*.elf
+*.map
+*.cof
+funclist
